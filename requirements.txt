@@ -3,4 +3,4 @@ google-genai==1.47.0
 pypdf==6.21.4
 faiss-cpu==1.13.0
 python-dotenv==1.2.1
-numpy==2.0.2
+numpy>=2.0.2,<3.0.0
