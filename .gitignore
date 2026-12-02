@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Logs & caches
+*.log
+.pytest_cache/
